@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TK Life · ย้ายที่อยู่แล้ว</title>
+<meta name="robots" content="noindex">
+<script>
+  // TK SchoolHub was renamed TK Life on 13 Dec 2026: keep ?go= (tapped notifications) and #… while moving.
+  // The old installed app's worker is removed so the old icon stops opening this address.
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => { if (r.scope.endsWith('/TK-SchoolHub/')) r.unregister(); })).catch(() => {});
+  location.replace('https://student69-debug.github.io/TK-Life/' + location.search + location.hash);
+</script>
+<style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;padding:16px;text-align:center;color:#0B2A6B}a{color:#1A6FD8;font-size:18px}</style>
+</head>
+<body>
+<div><h1 style="font-size:22px">TK SchoolHub เปลี่ยนชื่อเป็น TK Life แล้ว</h1>
+<p><a href="https://student69-debug.github.io/TK-Life/">ไปที่ TK Life</a></p>
+<p style="color:#555">ถ้าติดตั้งแอปไว้ ให้ลบไอคอนเดิม แล้วติดตั้งใหม่จากหน้า TK Life</p></div>
+</body>
+</html>
